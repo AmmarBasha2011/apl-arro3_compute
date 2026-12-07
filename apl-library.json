@@ -1,0 +1,20 @@
+{
+  "name": "arro3_compute",
+  "package": "arro3-compute",
+  "version": "1.0.0",
+  "title": "مكتبة arro3_compute — مكتبة arro3 للغة APL للغة APL",
+  "description": "مكتبة arro3 للغة APL. كلمات عربية للغة APL تلف حزمة arro3.",
+  "entry": "arro3_compute_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arro3-compute"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arro3_compute"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arro3_compute"
+}
